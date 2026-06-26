@@ -18,7 +18,7 @@ variable "instance_names" {
 }
 
 resource "aws_s3_bucket" "one" {
-  bucket = "my-project-bucket-jenkins-netflix-1234"
+  bucket = "my-project-bucket-jenkins-ansible-netflix-1234"
 }
 
 resource "aws_s3_bucket_versioning" "one" {
